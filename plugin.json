@@ -1,0 +1,17 @@
+{
+  "name": "tst-root-cause-systematic-debugging",
+  "displayName": "Systematic Root-Cause Debugging Before Writing Any Fix (Gỡ lỗi gốc rễ có hệ thống trước khi sửa mã)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/tst-root-cause-systematic-debugging",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Systematic Root-Cause Debugging Before Writing Any Fix | Gỡ lỗi gốc rễ có hệ thống trước khi sửa mã - Hướng dẫn kỹ sư gỡ lỗi theo bằng chứng trước khi sửa code, cô lập đầu vào lỗi",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply tst-root-cause-systematic-debugging (Gỡ lỗi gốc rễ có hệ thống trước khi sửa mã) to my current task",
+    "Validate inputs and checklist for tst-root-cause-systematic-debugging"
+  ]
+}
